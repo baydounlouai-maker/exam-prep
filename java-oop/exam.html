@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock exam · Java OOP · Exam Lab</title>
+<meta name="description" content="Java OOP mock exam: 15 mixed questions from Lectures 1–12. Multiple choice, fill in the blank, find the mistake and trace the output.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="oop.css">
+<script>try{var t=localStorage.getItem('examlab:theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="module" src="exam.js"></script>
+</head>
+<body>
+<div class="wrap wrap--narrow">
+  <header class="site-header">
+    <a class="back-link" href="session.html"><span data-icon="x"></span> Quit</a>
+    <div class="row" style="gap:10px">
+      <span class="chip clock-chip" id="clock"></span>
+      <span class="chip chip--accent" id="score">0 / 15</span>
+      <button class="btn btn--ghost btn--icon" type="button" data-theme-toggle aria-label="Switch theme"></button>
+    </div>
+  </header>
+</div>
+
+<main class="wrap wrap--narrow stack" style="gap:22px">
+  <div class="stack" style="gap:8px">
+    <div class="row row--between" style="font-size:14px;font-weight:600"><span>Java OOP · Mock exam</span><span id="counter"></span></div>
+    <div class="bar" role="progressbar" aria-label="Exam progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><span></span></div>
+  </div>
+  <div id="quiz" aria-live="polite"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wrap--narrow">
+    <span>15 questions drawn at random · about one minute each · 70% to pass</span>
+    <a href="session.html">Back to the session</a>
+  </div>
+</footer>
+</body>
+</html>

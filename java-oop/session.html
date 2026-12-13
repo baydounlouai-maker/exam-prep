@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3-hour session · Java OOP · Exam Lab</title>
+<meta name="description" content="A timed 3-hour Java OOP final sprint: present your project, drill Lectures 1–12, write code from scratch, then take a mock exam.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="oop.css">
+<script>try{var t=localStorage.getItem('examlab:theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="module" src="session.js"></script>
+</head>
+<body>
+<div class="wrap wrap--narrow">
+  <header class="site-header">
+    <a class="back-link" href="../index.html#courses"><span data-icon="left"></span> All courses</a>
+    <button class="btn btn--ghost btn--icon" type="button" data-theme-toggle aria-label="Switch theme"></button>
+  </header>
+</div>
+
+<main class="wrap wrap--narrow stack" style="gap:28px">
+  <div class="stack rise" style="gap:10px">
+    <span class="eyebrow">Java OOP · Final exam sprint</span>
+    <h1 class="page-title">Three hours to exam-ready</h1>
+    <p class="lead">Start the clock and follow the blocks in order. Each block has key ideas, drills that check themselves, and a class to write from scratch. The clock keeps running while you work inside a block.</p>
+  </div>
+
+  <section class="card card--pad clock-card rise rise-1" aria-label="Session clock">
+    <div class="stack" style="gap:14px;min-width:0">
+      <div class="clock-big" id="elapsed" aria-live="off">0:00:00 <small>/ 3:00:00</small></div>
+      <div class="clock-now">
+        <span class="clock-now__label" id="nowLabel">Up first</span>
+        <span class="clock-now__title" id="nowTitle"></span>
+        <span class="muted" id="nowMeta"></span>
+      </div>
+    </div>
+    <div class="clock-actions" id="actions"></div>
+    <div class="bar" role="progressbar" aria-label="Session progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><span></span></div>
+  </section>
+
+  <div id="alarm" aria-live="polite"></div>
+
+  <section class="stack" style="gap:16px" aria-labelledby="plan-title">
+    <div class="section-head"><h2 id="plan-title">The plan</h2><p id="planMeta"></p></div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section class="stack" style="gap:16px" aria-labelledby="tips-title">
+    <div class="section-head"><h2 id="tips-title">On exam day</h2></div>
+    <div class="tips" id="tips"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wrap--narrow">
+    <span>Progress and the clock are saved in this browser only.</span>
+    <a href="exam.html">Go straight to the mock exam</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -45,6 +45,23 @@ export const TOPICS = [
       { id: 'final', n: '★', title: 'Case-study final', desc: 'Unseen-style cases: diagnose, apply the models, write and self-mark. 60% to pass.', href: 'ebusiness/case.html', boss: true },
     ],
   },
+  {
+    id: 'java-oop',
+    title: 'Java OOP · 3-hour final sprint',
+    blurb: 'A timed session for the OOP final: present your project, drill Lectures 1–12, write classes from scratch, then a mock exam.',
+    extras: [{ label: 'Start the 3-hour session', href: 'java-oop/session.html' }],
+    lessons: [
+      { id: 'project', n: '1', title: 'Present your project', desc: 'The questions graders ask about any OOP project, answered out loud.', href: 'java-oop/block.html?b=project' },
+      { id: 'basics', n: '2', title: 'Basics & objects', desc: 'L1–5: integer division, switch, loops, constructors and toString.', href: 'java-oop/block.html?b=basics' },
+      { id: 'encap', n: '3', title: 'Encapsulation & static', desc: 'L6–7: private fields, getters and setters, this, static.', href: 'java-oop/block.html?b=encap' },
+      { id: 'uml', n: '4', title: 'UML & relationships', desc: 'L8: visibility, aggregation vs composition, multiplicity, UML to code.', href: 'java-oop/block.html?b=uml' },
+      { id: 'inherit', n: '5', title: 'Inheritance', desc: 'L9: extends, super, protected, overriding, constructor order.', href: 'java-oop/block.html?b=inherit' },
+      { id: 'poly', n: '6', title: 'Polymorphism', desc: 'L10–11: dynamic binding, casting, overloading and output puzzles.', href: 'java-oop/block.html?b=poly' },
+      { id: 'abstract', n: '7', title: 'Interfaces & abstract classes', desc: 'L12: full vs partial abstraction and what must be implemented.', href: 'java-oop/block.html?b=abstract' },
+      { id: 'except', n: '8', title: 'Exceptions', desc: 'L12: checked vs unchecked, try/catch, throw and throws.', href: 'java-oop/block.html?b=except' },
+      { id: 'exam', n: '★', title: 'Mock exam', desc: '15 mixed questions from every block. 70% to pass.', href: 'java-oop/exam.html', boss: true },
+    ],
+  },
 ];
 
 /** Placeholder cards shown under the live courses. */
