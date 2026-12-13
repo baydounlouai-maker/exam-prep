@@ -95,6 +95,7 @@ function finish() {
       <strong>${fmt(questionTitle(r.kind, r.item))}</strong><br>${fmt(r.item.e || 'Blank answers: ' + r.item.ans.map((a) => a[0]).join(', '))}</div>`).join('')}</div>` : ''}
     <div class="row" style="justify-content:center;gap:12px">
       <button class="btn btn--primary" type="button" id="again"><span data-icon="redo"></span> New set of questions</button>
+      <a class="btn btn--sun" href="cheatsheet.html">Review the cheat sheet</a>
       <a class="btn" href="session.html">Back to the session</a>
     </div>
   </div>`;

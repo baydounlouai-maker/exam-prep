@@ -11,7 +11,7 @@ Exam prep in small, clickable pieces: short animated lessons, hands-on exercises
 | 1 | Java UML diagrams | The class box · Visibility symbols · Relationships · Multiplicity · Boss quiz |
 | 2 | IC3 GS5 · Computing Fundamentals | Ch 1 Operating Systems · Ch 2 Hardware · Ch 3 Networks & Mobile · Ch 4 File Management · Ch 5 Software · Ch 6 Cloud Computing · Ch 7 Security & Maintenance · Mock exam |
 | 3 | E-Business · Digital business strategy (Chaffey Ch 5) | 7 video lessons · Case-study final · Cheat sheet |
-| 4 | Java OOP · 3-hour final sprint | Present your project · Basics & objects · Encapsulation & static · UML & relationships · Inheritance · Polymorphism · Interfaces & abstract classes · Exceptions · Mock exam |
+| 4 | Java OOP · 3-hour final sprint | Present your project · Basics & objects · Encapsulation & static · UML & relationships · Inheritance · Polymorphism · Interfaces & abstract classes · Exceptions · Mock exam · Cheat sheet |
 
 Every lesson ends with a mini quiz. Finishing it marks the lesson done. The Java boss quiz clears at 80%; the IC3 mock exam draws 25 random questions and passes at 70% (like 700/1000).
 The E-Business lessons open with an animated video (chapters, captions, optional browser voice, quick-check questions that pause the video). Its final is a case study: fictional company briefs with evidence-spotting, model tasks and a written answer you self-mark against a model answer.
@@ -53,6 +53,8 @@ java-oop/                Course 4: a timed 3-hour session
   session.html/.js       The session clock and timeline (start here)
   block.html/.js         One page renders any block: block.html?b=basics, ?b=poly …
   exam.html/.js          Mock exam: 15 mixed questions
+  cheatsheet.html/.js    Revision cards with search, topic filters (?g=poly) and a Test me mode
+  data/cheatsheet.js     The cheat sheet cards
   drills.js              Exercise cards: multiple choice, fill in, find the mistake, trace, write, spoken questions
   clock.js               Session clock shared by every page (localStorage)
   data/bank.js           Every exercise, tagged by topic

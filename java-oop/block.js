@@ -71,7 +71,10 @@ function renderIntro() {
     $('#intro').innerHTML = `<section class="stack" style="gap:14px" aria-labelledby="ideas-title">
       <div class="section-head"><h2 id="ideas-title">Key ideas</h2><p>Read these in two minutes, then drill.</p></div>
       <div class="ideas">${block.ideas.map((i) => `<div class="idea"><b>${esc(i.k)}</b><span>${fmt(i.v)}</span></div>`).join('')}</div>
-      ${block.more ? `<a class="btn" style="align-self:flex-start" href="${esc(block.more.href)}">${esc(block.more.label)} ${ICON.right(16)}</a>` : ''}
+      <div class="row" style="gap:10px">
+        <a class="btn btn--sun" href="cheatsheet.html?g=${esc(block.id)}">Cheat sheet for this block ${ICON.right(16)}</a>
+        ${block.more ? `<a class="btn" href="${esc(block.more.href)}">${esc(block.more.label)} ${ICON.right(16)}</a>` : ''}
+      </div>
     </section>`;
     return;
   }

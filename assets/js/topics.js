@@ -49,7 +49,7 @@ export const TOPICS = [
     id: 'java-oop',
     title: 'Java OOP · 3-hour final sprint',
     blurb: 'A timed session for the OOP final: present your project, drill Lectures 1–12, write classes from scratch, then a mock exam.',
-    extras: [{ label: 'Start the 3-hour session', href: 'java-oop/session.html' }],
+    extras: [{ label: 'Start the 3-hour session', href: 'java-oop/session.html' }, { label: 'Cheat sheet', href: 'java-oop/cheatsheet.html' }],
     lessons: [
       { id: 'project', n: '1', title: 'Present your project', desc: 'The questions graders ask about any OOP project, answered out loud.', href: 'java-oop/block.html?b=project' },
       { id: 'basics', n: '2', title: 'Basics & objects', desc: 'L1–5: integer division, switch, loops, constructors and toString.', href: 'java-oop/block.html?b=basics' },
